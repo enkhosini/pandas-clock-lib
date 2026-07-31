@@ -1,3 +1,2 @@
-I made this library because i realised that pandas can only work with date information really well and it lacks heavily on the time aspect and i needed that time manipulation in a project i was working on so i decided to make it myself
-
-Contributions to the project are most welcome
+I made this library because i wanted to just try making a time only implementation of the datetime64 format in pandas
+just because i personally find it tedious to always have to attach a date to the data when you are only concerned with the time information.
